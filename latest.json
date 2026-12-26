@@ -1,6 +1,6 @@
 {
- "version": "1.5.0",
- "notes": "Nexus Attendant app for Android phones, works without network. Pumps and 2 separate bulks with icons. Tank dips at closing and a full shift report.",
- "size": 752854,
- "sha256": "8d938e929fd20949f9a2c4538e7ebeed9ee414470d6d72f4664da8e3c5bf3e8c"
+ "version": "1.6.0",
+ "notes": "New look: new colors, new fonts, a bar on top in place of the side bar, a new Forecourt page and a Compact or Touch size. All features stay the same. Phone app 1.1.0 has the same new colors.",
+ "size": 827197,
+ "sha256": "e2f62cd86b0bdd58fc492230e1cde38c5a0fae95cf02dd4b8503ea4381e97788"
 }
