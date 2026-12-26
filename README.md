@@ -1,7 +1,12 @@
 # Nexus Petroleum station software
 
-1. Download **Nexus-Petroleum.zip** and extract it on the office computer (Windows 10 or 11).
-2. Double-click **Nexus.exe** in the folder. The steps are in **Read me first.txt**.
+## Install on the office computer (Windows 10 or 11)
+
+1. Download **[Nexus-Setup.exe](https://github.com/bashkaziba256/nexus-download/raw/main/Nexus-Setup.exe)** and open it.
+2. If Windows shows a blue warning, press **More info**, then **Run anyway**.
+3. Press **Next**, **Install**, then **Finish**. Type your meters, tank dips and prices on the first page.
+
+If Nexus is already installed, the setup keeps your data. **Nexus-Petroleum.zip** is the same program without a setup.
 
 Nexus finds new versions by itself: open Staff and settings, then press **Check for updates**.
 
