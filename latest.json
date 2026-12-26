@@ -1,6 +1,6 @@
 {
- "version": "1.8.0",
- "notes": "Daily sales report in your order: fuel in the tank, meter sales, discount, invoice customers with shortages, loyalty redemption, expenses, cash banked and mobile money, credit payments. Summary on the side.",
- "size": 828961,
- "sha256": "ff67bbfc0ac6117b80952a545650c4d26e9e8ad837efa1e13d38fde3db198bc7"
+ "version": "1.9.0",
+ "notes": "Meter photos when closing a shift: the app reads the numbers. Sell by cash or by litres, no number pad, new sell app. New pumps in the shift. Bigger reports: fuel, attendants, credit customers, expenses and profit, with Excel. Install the new phone app 1.2.0 from Connect devices.",
+ "size": 1475975,
+ "sha256": "c1ce71b8871376fec0c023990d16a7b6ab95f3fa4ef8305629c1c23ec655d8a8"
 }
