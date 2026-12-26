@@ -1,6 +1,6 @@
 {
- "version": "1.6.0",
- "notes": "New look: new colors, new fonts, a bar on top in place of the side bar, a new Forecourt page and a Compact or Touch size. All features stay the same. Phone app 1.1.0 has the same new colors.",
- "size": 827197,
- "sha256": "e2f62cd86b0bdd58fc492230e1cde38c5a0fae95cf02dd4b8503ea4381e97788"
+ "version": "1.7.0",
+ "notes": "New daily sales report: a money line on top, all meters in one table, one cash count, and it prints on one page on a normal day.",
+ "size": 828983,
+ "sha256": "7fd467dcf56da01c21caa424349a5c11eebb4fe84320cbca40b507bcc192b3c8"
 }
