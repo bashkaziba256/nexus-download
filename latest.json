@@ -1,6 +1,6 @@
 {
- "version": "1.7.0",
- "notes": "New daily sales report: a money line on top, all meters in one table, one cash count, and it prints on one page on a normal day.",
- "size": 828983,
- "sha256": "7fd467dcf56da01c21caa424349a5c11eebb4fe84320cbca40b507bcc192b3c8"
+ "version": "1.8.0",
+ "notes": "Daily sales report in your order: fuel in the tank, meter sales, discount, invoice customers with shortages, loyalty redemption, expenses, cash banked and mobile money, credit payments. Summary on the side.",
+ "size": 828961,
+ "sha256": "ff67bbfc0ac6117b80952a545650c4d26e9e8ad837efa1e13d38fde3db198bc7"
 }
