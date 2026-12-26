@@ -1,6 +1,6 @@
 {
- "version": "1.9.0",
- "notes": "Meter photos when closing a shift: the app reads the numbers. Sell by cash or by litres, no number pad, new sell app. New pumps in the shift. Bigger reports: fuel, attendants, credit customers, expenses and profit, with Excel. Install the new phone app 1.2.0 from Connect devices.",
- "size": 1475975,
- "sha256": "c1ce71b8871376fec0c023990d16a7b6ab95f3fa4ef8305629c1c23ec655d8a8"
+ "version": "2.0.0",
+ "notes": "New: transaction number for MoMo and Airtel. Number plate and driver on credit sales. Photo of the opening meters. Attendants give cash to the office during the shift. Wages page that takes away shortages. Automatic backup to a flash disk or online. See your station from home on your phone. Dip in centimetres with a tank chart. Install the new phone app 1.3.0 from Connect devices.",
+ "size": 1512673,
+ "sha256": "45056bba615477779b2bea43c090e5b05bed9d6c5c3b312922989c843e89cf45"
 }

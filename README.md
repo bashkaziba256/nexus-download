@@ -14,4 +14,10 @@ Nexus finds new versions by itself: open Staff and settings, then press **Check 
 
 **Nexus-Attendant.apk** is the app for pump attendants. It keeps selling when the network stops, and sends the sales when the phone is back on the station network. When closing a shift, the attendant takes a photo of each meter and the app reads the numbers on the phone. The easy way to install it: open **Connect devices** in Nexus and scan the code with the phone.
 
+The same app lets the owner see the station from home: open **Backup and home view** in Nexus and scan the code with the phone.
+
+## New computer?
+
+Install Nexus, put in the backup disk, and press **Use a backup** on the first page.
+
 Receipts from Nexus are not tax receipts.
