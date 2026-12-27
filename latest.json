@@ -1,6 +1,6 @@
 {
- "version": "2.1.0",
- "notes": "New navy blue look with new icons.\nDelivery with truck, driver, seals and water check. It makes the supplier bill and the buying cost by itself.\nOld debts with reminders. Bank check. Pump care. Attendance. Targets. All stations together.\nWhatsApp by itself with a WhatsApp Business account.\nNew role: cashier. The owner can do everything.\nClosing meter by photo or typed by hand. 80 mm expense ticket and 58 mm receipt.\nPhones: install the new Nexus Attendant 1.4.0 from Connect devices.",
- "size": 1584329,
- "sha256": "6f2e8ffe7646f4db2f1cc4eddf18eab942f7e7487c280abf435b6acdea891aaa"
+ "version": "2.1.1",
+ "notes": "Daily report: when the price changes, each pump has one line and the old price has one line for all pumps.\nA credit customer can have a higher price than the pump.\nThe number plate now shows on the invoices of the daily report.\nPhones: install Nexus Attendant 1.4.1 from Connect devices.",
+ "size": 1586725,
+ "sha256": "8df24481f3de44911ba6c1bf953251f4a6e2c381a359442f1f40775ba0bbea17"
 }
