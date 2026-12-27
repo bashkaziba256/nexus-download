@@ -1,6 +1,6 @@
 {
- "version": "2.1.1",
- "notes": "Daily report: when the price changes, each pump has one line and the old price has one line for all pumps.\nA credit customer can have a higher price than the pump.\nThe number plate now shows on the invoices of the daily report.\nPhones: install Nexus Attendant 1.4.1 from Connect devices.",
- "size": 1586725,
- "sha256": "8df24481f3de44911ba6c1bf953251f4a6e2c381a359442f1f40775ba0bbea17"
+ "version": "2.2.0",
+ "notes": "Every report is now a PDF file and an Excel file, with your logo and one design. Press PDF or Excel at the top of the page.\nThe Excel files have real numbers and totals that calculate.\nThe phone app does not change.",
+ "size": 1611064,
+ "sha256": "08d0f2f4572bf99d632c30fb27dc2c1e92c0011c744ac0e28ebd08a99542e379"
 }
