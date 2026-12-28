@@ -1,6 +1,6 @@
 {
- "version": "2.5.2",
- "notes": "Money denomination: the narration is now a numbered list of names with amounts, and it prints after the total in words.\nThe 80 mm paper starts at the top, without empty space.",
- "size": 1711223,
- "sha256": "8e923c950910f44286d8eeaf6840b6bb1f104b2074155c13f8c9cb83cf29929b"
+ "version": "2.6.0",
+ "notes": "Everything fits the screen, also on small laptops and phones\nThe cashier confirms cash, mobile money and credit payments. Cash is given without PIN\nThe office allows a discount from its own screen\nAttendants see all credit customers and receive credit payments\nLoyalty categories, for example Boda 1 litre gives 10 points\nClosing meters and dips are filled in: Same or Different. The attendant checks the full shift, corrects and submits\nLess than 100 shillings is not a shortage\nTickets print straight to the 80 mm printer, without empty paper\nDaily report: credit payments and mobile money transfers at the bottom, under a line",
+ "size": 1746593,
+ "sha256": "19743f54b2e6a615674f5133f2b9d8f6242861d5f15a085de145a909ee2e3a50"
 }
