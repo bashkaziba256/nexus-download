@@ -1,6 +1,6 @@
 {
- "version": "2.2.0",
- "notes": "Every report is now a PDF file and an Excel file, with your logo and one design. Press PDF or Excel at the top of the page.\nThe Excel files have real numbers and totals that calculate.\nThe phone app does not change.",
- "size": 1611064,
- "sha256": "08d0f2f4572bf99d632c30fb27dc2c1e92c0011c744ac0e28ebd08a99542e379"
+ "version": "2.3.0",
+ "notes": "Settings has a new page for computers and phones: connect, allow, turn off and remove. It also opens the Windows Firewall for you.\nEmail sends the message with the PDF and the Excel file. For WhatsApp the two files are ready to paste.\nNew Reset page to start from zero. It makes a backup first.\nThe attendant presses Same or Different for each meter to start a shift. No photo.\nPhones need the new app, 1.5.0: open Settings, Computers and phones.",
+ "size": 1620283,
+ "sha256": "6d0e4470c80606a54ae81ae95a35a613517109400f17a1d804ca80ba9be34697"
 }
