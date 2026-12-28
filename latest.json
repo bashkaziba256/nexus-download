@@ -1,6 +1,6 @@
 {
- "version": "2.4.0",
- "notes": "Connect a computer or a phone with a short code. It works once, for 10 minutes.\nA second computer with Nexus can now work on the main computer: press Connect to a main computer.\nWhen the connection is turned off you see two buttons: let others connect, or connect to a main computer.\nYou are signed in after the last number of your PIN. No need to press Sign in.\nPhone app 1.6.0 has the code and the new sign in. Install it from Settings, Computers and phones.",
- "size": 1629951,
- "sha256": "86010aa09d0ed68e59a2ee2ee13066846a1bc60c6348be5f4f53dea52a24110a"
+ "version": "2.5.1",
+ "notes": "The daily report has a new design with the Nexus brand: on the screen, on paper and in the PDF.\nThe daily report shows only what has records on that day.\nNew Money denomination: type your notes and coins from 50,000 to 100, write a narration, and print it on 80 mm paper.",
+ "size": 1709259,
+ "sha256": "e64636846648467b625ad29ef2908df63138de47f0fe313444f106693e1d6b67"
 }
