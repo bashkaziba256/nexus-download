@@ -10,6 +10,13 @@ If Nexus is already installed, the setup keeps your data. **Nexus-Petroleum.zip*
 
 Nexus finds new versions by itself: open **Settings**, **Version and updates**, then press **Check for updates**.
 
+## A second computer in the office
+
+1. On the main computer open **Settings**, **Computers and phones**, and press **Connect a computer**. It shows an address and a code.
+2. Install Nexus on the second computer, press **Connect to a main computer** on the first page, and type the address and the code.
+
+The code works once, for 10 minutes. The main computer must stay on.
+
 ## Nexus Attendant for Android phones
 
 **Nexus-Attendant.apk** is the app for pump attendants. It keeps selling when the network stops, and sends the sales when the phone is back on the station network. At the start of a shift the attendant checks each meter and presses Same or Different. When closing, the attendant takes a photo of each meter and the app reads the numbers on the phone. The easy way to install it: open **Settings**, **Computers and phones** in Nexus, press **Connect a phone** and scan the code with the phone.

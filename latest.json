@@ -1,6 +1,6 @@
 {
- "version": "2.3.0",
- "notes": "Settings has a new page for computers and phones: connect, allow, turn off and remove. It also opens the Windows Firewall for you.\nEmail sends the message with the PDF and the Excel file. For WhatsApp the two files are ready to paste.\nNew Reset page to start from zero. It makes a backup first.\nThe attendant presses Same or Different for each meter to start a shift. No photo.\nPhones need the new app, 1.5.0: open Settings, Computers and phones.",
- "size": 1620283,
- "sha256": "6d0e4470c80606a54ae81ae95a35a613517109400f17a1d804ca80ba9be34697"
+ "version": "2.4.0",
+ "notes": "Connect a computer or a phone with a short code. It works once, for 10 minutes.\nA second computer with Nexus can now work on the main computer: press Connect to a main computer.\nWhen the connection is turned off you see two buttons: let others connect, or connect to a main computer.\nYou are signed in after the last number of your PIN. No need to press Sign in.\nPhone app 1.6.0 has the code and the new sign in. Install it from Settings, Computers and phones.",
+ "size": 1629951,
+ "sha256": "86010aa09d0ed68e59a2ee2ee13066846a1bc60c6348be5f4f53dea52a24110a"
 }
