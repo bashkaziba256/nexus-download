@@ -1,6 +1,6 @@
 {
- "version": "2.5.1",
- "notes": "The daily report has a new design with the Nexus brand: on the screen, on paper and in the PDF.\nThe daily report shows only what has records on that day.\nNew Money denomination: type your notes and coins from 50,000 to 100, write a narration, and print it on 80 mm paper.",
- "size": 1709259,
- "sha256": "e64636846648467b625ad29ef2908df63138de47f0fe313444f106693e1d6b67"
+ "version": "2.5.2",
+ "notes": "Money denomination: the narration is now a numbered list of names with amounts, and it prints after the total in words.\nThe 80 mm paper starts at the top, without empty space.",
+ "size": 1711223,
+ "sha256": "8e923c950910f44286d8eeaf6840b6bb1f104b2074155c13f8c9cb83cf29929b"
 }
