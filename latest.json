@@ -1,6 +1,6 @@
 {
- "version": "2.6.0",
- "notes": "Everything fits the screen, also on small laptops and phones\nThe cashier confirms cash, mobile money and credit payments. Cash is given without PIN\nThe office allows a discount from its own screen\nAttendants see all credit customers and receive credit payments\nLoyalty categories, for example Boda 1 litre gives 10 points\nClosing meters and dips are filled in: Same or Different. The attendant checks the full shift, corrects and submits\nLess than 100 shillings is not a shortage\nTickets print straight to the 80 mm printer, without empty paper\nDaily report: credit payments and mobile money transfers at the bottom, under a line",
- "size": 1746593,
- "sha256": "19743f54b2e6a615674f5133f2b9d8f6242861d5f15a085de145a909ee2e3a50"
+ "version": "2.7.0",
+ "notes": "Licence: Nexus works 30 days on a new computer, then it needs a licence key\nThe licence page shows until when Nexus works. The records always stay\nThe owner of Nexus makes keys for his clients in Settings, Client licences",
+ "size": 1755331,
+ "sha256": "aed663a15025c9718dea976199bfefbb1a881317311853694438ac82a2e9926f"
 }

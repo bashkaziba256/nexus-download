@@ -19,9 +19,13 @@ The code works once, for 10 minutes. The main computer must stay on.
 
 ## Nexus Attendant for Android phones
 
-**Nexus-Attendant.apk** is the app for pump attendants. It keeps selling when the network stops, and sends the sales when the phone is back on the station network. At the start of a shift the attendant checks each meter and presses Same or Different. When closing, the attendant takes a photo of each meter and the app reads the numbers on the phone. The easy way to install it: open **Settings**, **Computers and phones** in Nexus, press **Connect a phone** and scan the code with the phone.
+**Nexus-Attendant.apk** is the app for pump attendants. It keeps selling when the network stops, and sends the sales when the phone is back on the station network. At the start of a shift the attendant checks each meter and presses Same or Different. When closing, the numbers are filled in, and the attendant checks the full shift before sending it. The easy way to install it: open **Settings**, **Computers and phones** in Nexus, press **Connect a phone** and scan the code with the phone.
 
 The same app lets the owner see the station from home: open **Backup and home view** in Nexus and scan the code with the phone.
+
+## Licence
+
+Nexus works 30 days on a new computer. After that it needs a licence key. Open **Settings**, **Licence**, send the computer code to the person who sold you Nexus, and paste the key you get back. When a licence ends, no new shift can be opened, but all records and reports stay.
 
 ## New computer?
 
