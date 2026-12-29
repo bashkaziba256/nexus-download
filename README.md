@@ -27,6 +27,10 @@ The same app lets the owner see the station from home: open **Backup and home vi
 
 Nexus works 30 days on a new computer. After that it needs a licence key. Open **Settings**, **Licence**, send the computer code to the person who sold you Nexus, and paste the key you get back. When a licence ends, no new shift can be opened, but all records and reports stay.
 
+## Cloud backup
+
+When your Nexus supplier offers it and you agree, a locked copy of your records goes to the cloud once a day. Turn it on in **Settings**, **Backup and home view**. Only your supplier can open the copy, to bring your records back when you ask.
+
 ## New computer?
 
 Install Nexus, put in the backup disk, and press **Use a backup** on the first page.

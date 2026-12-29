@@ -1,6 +1,6 @@
 {
- "version": "2.7.0",
- "notes": "Licence: Nexus works 30 days on a new computer, then it needs a licence key\nThe licence page shows until when Nexus works. The records always stay\nThe owner of Nexus makes keys for his clients in Settings, Client licences",
- "size": 1755331,
- "sha256": "aed663a15025c9718dea976199bfefbb1a881317311853694438ac82a2e9926f"
+ "version": "2.8.0",
+ "notes": "The Licence page works again. In 2.7.0 it reloaded all the time\nCloud backup: a locked copy of the records goes to the cloud every day, when the station owner agrees\nThe owner of Nexus sees the last copy of each client, and can bring the records back\nA backup file can be put back from Backup and home view, or when you set up a new computer",
+ "size": 1770251,
+ "sha256": "65a1f8d9c52b39a99e65fa9579aa3db5f2bcde615379c2a82faf0fb82c404f42"
 }
