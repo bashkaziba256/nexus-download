@@ -1,6 +1,6 @@
 {
- "version": "2.8.0",
- "notes": "The Licence page works again. In 2.7.0 it reloaded all the time\nCloud backup: a locked copy of the records goes to the cloud every day, when the station owner agrees\nThe owner of Nexus sees the last copy of each client, and can bring the records back\nA backup file can be put back from Backup and home view, or when you set up a new computer",
- "size": 1770251,
- "sha256": "65a1f8d9c52b39a99e65fa9579aa3db5f2bcde615379c2a82faf0fb82c404f42"
+ "version": "2.9.0",
+ "notes": "Credit customers: groups like Taxi, opening balance, discount, statement for the dates you choose, and search\nAccounts: main accounts and sub accounts. Put money in, take it out, move it, and print a statement\nExpenses: a new ticket. The office pays, or sends it to an attendant who pays. Attendants also record expenses\nAttendants receive payments only from taxis, with the number plate. It stays apart from cash sales\nDaily report: one credit list with one total. A shortage that comes from wages is in this list\nThe attendant prints the shift on 58 mm or 80 mm. The cashier prints the money that was confirmed\nMeters show 3 decimals",
+ "size": 1799714,
+ "sha256": "f2d2a39e3068aa40f648d9acda9ed1c1b9c1ade353dd92a6413b12438109132b"
 }
