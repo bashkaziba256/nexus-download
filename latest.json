@@ -1,6 +1,6 @@
 {
  "version": "2.9.0",
- "notes": "Credit customers: groups like Taxi, opening balance, discount, statement for the dates you choose, and search\nAccounts: main accounts and sub accounts. Put money in, take it out, move it, and print a statement\nExpenses: a new ticket. The office pays, or sends it to an attendant who pays. Attendants also record expenses\nAttendants receive payments only from taxis, with the number plate. It stays apart from cash sales\nDaily report: one credit list with one total. A shortage that comes from wages is in this list\nThe attendant prints the shift on 58 mm or 80 mm. The cashier prints the money that was confirmed\nMeters show 3 decimals",
- "size": 1799714,
- "sha256": "f2d2a39e3068aa40f648d9acda9ed1c1b9c1ade353dd92a6413b12438109132b"
+ "notes": "Credit customers can have sub accounts. Example: a district with Agriculture, Works and Water. The main account shows the total, and its statement has them all\nCredit customers: groups like Taxi, opening balance, deposits, discount, statement for the dates you choose, and search\nExpenses: a new ticket. The office pays, or sends it to an attendant who pays. Attendants also record expenses\nAttendants receive payments only from taxis, with the number plate. It stays apart from cash sales\nDaily report: one credit list with one total, and credit payments are one line for each group or main account. A shortage that comes from wages is in the credit list\nThe attendant prints the shift on 58 mm or 80 mm. The cashier prints the money that was confirmed\nMeters show 3 decimals",
+ "size": 1803702,
+ "sha256": "80cfd338c2ec7a89c7471625e20409d9b8b30c8948bdfda2be8adf3d7a88b163"
 }
