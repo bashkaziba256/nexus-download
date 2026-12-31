@@ -1,6 +1,6 @@
 {
- "version": "2.9.0",
- "notes": "Credit customers can have sub accounts. Example: a district with Agriculture, Works and Water. The main account shows the total, and its statement has them all\nCredit customers: groups like Taxi, opening balance, deposits, discount, statement for the dates you choose, and search\nExpenses: a new ticket. The office pays, or sends it to an attendant who pays. Attendants also record expenses\nAttendants receive payments only from taxis, with the number plate. It stays apart from cash sales\nDaily report: one credit list with one total, and credit payments are one line for each group or main account. A shortage that comes from wages is in the credit list\nThe attendant prints the shift on 58 mm or 80 mm. The cashier prints the money that was confirmed\nMeters show 3 decimals",
- "size": 1803702,
- "sha256": "80cfd338c2ec7a89c7471625e20409d9b8b30c8948bdfda2be8adf3d7a88b163"
+ "version": "2.10.0",
+ "notes": "Discounts: only the owner, manager and supervisor give them, on the new page Give a discount. Attendants cannot give or ask for a discount\nA discount can go on a sale that is already recorded, or on fuel that the attendant did not record\nThe attendant can give money even when the recorded cash is not enough. The cash shows minus, and the next cash sales reduce it",
+ "size": 1804691,
+ "sha256": "7768d0ad31e9b268f4c1ee5cab75b31fb42ecb8eed41a16f04f1d5a119308ae5"
 }
