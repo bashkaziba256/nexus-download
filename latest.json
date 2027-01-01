@@ -1,6 +1,6 @@
 {
- "version": "2.10.0",
- "notes": "Discounts: only the owner, manager and supervisor give them, on the new page Give a discount. Attendants cannot give or ask for a discount\nA discount can go on a sale that is already recorded, or on fuel that the attendant did not record\nThe attendant can give money even when the recorded cash is not enough. The cash shows minus, and the next cash sales reduce it",
- "size": 1804691,
- "sha256": "7768d0ad31e9b268f4c1ee5cab75b31fb42ecb8eed41a16f04f1d5a119308ae5"
+ "version": "2.11.0",
+ "notes": "Pump page: one box for each way of paying, like credit, Airtel, MTN, Visa and cash, with its total. Tick each line when you checked it\nAttendant app: sales are put together by how the customer paid\nShift paper: shorter, with every list and its total, the cash deposits and the variance\nMeters and litres show every digit, 3 decimals. The pump page shows the difference between the meter and the recorded sales\nDiscount with cash back: the customer pays the full amount by mobile money or Visa, and the attendant gives the discount back in cash",
+ "size": 1811066,
+ "sha256": "5f5466ff9dde60d5a3d3bf4cc5a5a0a6cd9819e3de2f646f40db21898af67f20"
 }
