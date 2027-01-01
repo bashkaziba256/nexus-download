@@ -1,6 +1,6 @@
 {
- "version": "2.11.0",
- "notes": "Pump page: one box for each way of paying, like credit, Airtel, MTN, Visa and cash, with its total. Tick each line when you checked it\nAttendant app: sales are put together by how the customer paid\nShift paper: shorter, with every list and its total, the cash deposits and the variance\nMeters and litres show every digit, 3 decimals. The pump page shows the difference between the meter and the recorded sales\nDiscount with cash back: the customer pays the full amount by mobile money or Visa, and the attendant gives the discount back in cash",
- "size": 1811066,
- "sha256": "5f5466ff9dde60d5a3d3bf4cc5a5a0a6cd9819e3de2f646f40db21898af67f20"
+ "version": "2.11.1",
+ "notes": "New tank pictures: real steel tanks with the color of the fuel. Petrol is red, diesel is green, kerosene is light blue",
+ "size": 1812964,
+ "sha256": "0d672bc55b5cbbef5516b27414e09c9e06813ec28364ce0122231ca0e45d7cf4"
 }
