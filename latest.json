@@ -1,6 +1,6 @@
 {
  "version": "2.11.1",
- "notes": "New tank pictures: real steel tanks with the color of the fuel. Petrol is red, diesel is green, kerosene is light blue",
- "size": 1812964,
- "sha256": "0d672bc55b5cbbef5516b27414e09c9e06813ec28364ce0122231ca0e45d7cf4"
+ "notes": "The tanks show the color of the fuel. Petrol is red, diesel is green, kerosene is light blue",
+ "size": 1812362,
+ "sha256": "e89209c8bd0f3822c3d0836885bf1c720fcac6215971d3b476c546903acb6171"
 }
