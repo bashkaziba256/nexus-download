@@ -1,6 +1,6 @@
 {
- "version": "2.11.1",
- "notes": "The tanks show the color of the fuel. Petrol is red, diesel is green, kerosene is light blue",
- "size": 1812362,
- "sha256": "e89209c8bd0f3822c3d0836885bf1c720fcac6215971d3b476c546903acb6171"
+ "version": "2.11.2",
+ "notes": "New look for the tanks: a color ring for petrol, diesel and kerosene. The small dark mark shows when to order fuel.",
+ "size": 1811612,
+ "sha256": "176f9e1359f5a855bf5bf80e9e846fa3ce51f3ab9ab106818c1cb177ea62278c"
 }
