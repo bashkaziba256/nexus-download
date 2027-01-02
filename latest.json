@@ -1,6 +1,6 @@
 {
- "version": "2.12.0",
- "notes": "Customers and staff: export to Excel and import from Excel or CSV. Money paid in advance is now apart from what customers owe.",
- "size": 1826319,
- "sha256": "ef0152a888c3d454481d6c6ba2b890981b10f45bb80effa01823b64438f948bd"
+ "version": "2.12.1",
+ "notes": "Phone app 1.11: a sale is saved and shown in less than 1 second, also with slow Wi-Fi. No sale is missed after the Sell button. Only Day and Night shifts. Clear total on Confirm money.",
+ "size": 1828393,
+ "sha256": "3fe646f27ae33ab5d9e38b494df30ce5e061c67c612020a0cd25f571bc5dfce6"
 }
